@@ -8,6 +8,12 @@ The supplied screenshot is preserved unchanged at [`proof/pull-request-proof.png
 
 ![Pull request proof screenshot](./pull-request-proof.png)
 
+## Tools-used evidence
+
+The following image is a terminal-style record generated from fresh command output. It visibly records the repository visibility check, production build, code-pattern verification, pull-request status, and clean Git branch status.
+
+![Tools and command evidence](./tools-used-evidence.png)
+
 ## Implementation evidence
 
 | File | Completed work |
